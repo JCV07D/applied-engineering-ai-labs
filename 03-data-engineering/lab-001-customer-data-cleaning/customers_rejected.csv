@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,city,monthly_revenue,status,rejection_reason
+1004,Sarah,Wilson,,Tampa,175.00,active,Missing email
+1002,Maria,Garcia,maria@example.com,Lutz,185.00,active,Duplicate customer ID
+1005,Michael,Jones,michael@example.com,Brandon,,active,Missing revenue
+1007,Robert,Miller,robert@example.com,Tampa,-50.00,active,Invalid revenue amount
+1009,James,Taylor,james@example.com,Brandon,invalid,active,Invalid numeric revenue

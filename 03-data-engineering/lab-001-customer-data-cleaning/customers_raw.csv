@@ -1,0 +1,12 @@
+customer_id,first_name,last_name,email,city,monthly_revenue,status
+1001,john,SMITH,john@example.com,tampa,150.00,active
+1002, MARIA ,garcia,maria@example.com,LUTZ,185.00,Active
+1003,David,Brown,david@example.com,Tampa,200.00,active
+1004,Sarah,Wilson,,Tampa,175.00,active
+1002, MARIA ,garcia,maria@example.com,LUTZ,185.00,Active
+1005,Michael,Jones,michael@example.com,Brandon,,active
+1006,Emily,Davis,emily@example.com,Lutz,225.00,inactive
+1007,Robert,Miller,robert@example.com,TAMPA,-50.00,active
+1008,Ana,Lopez,ana@example.com,Tampa,190.00,ACTIVE
+1009,James,Taylor,james@example.com,Brandon,invalid,active
+1010,Laura,Anderson,laura@example.com,Lutz,210.00,active
